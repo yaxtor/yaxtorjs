@@ -15,6 +15,6 @@
   },
   "dependencies": {
     "d3-dsv": "^2.0.0",
-    "mathjs": "^9.3.0"
+    "mathjs": "^15.2.0"
   }
 }
